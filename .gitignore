@@ -1,0 +1,32 @@
+# Local development
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/
+__pycache__/
+*.py[cod]
+*.log
+.coverage/
+.tmp/
+.env*
+
+# Never commit private exports, statements or browser profiles.
+*.json
+!package.json
+*.csv
+*.tsv
+*.xls*
+*.zip
+*.sqlite*
+*.db
+*.bak
+*.har
+*.pdf
+downloads/
+profile/
+!tests/fixtures/fake-*.csv
+!tests/fixtures/fake-*.xlsx
+
+# Local handoff when the workspace Git directory is mounted read-only.
+/park-ledger.patch

@@ -1,0 +1,8 @@
+{
+  "name": "park-personal-ledger",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/run.js"
+  }
+}

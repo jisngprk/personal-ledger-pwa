@@ -1,0 +1,10 @@
+* text=auto
+*.js text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.png binary
+*.xlsx binary
+# BOM, CRLF and legacy Korean encoding are part of these parser fixtures.
+tests/fixtures/*.csv binary
